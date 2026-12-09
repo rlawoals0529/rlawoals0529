@@ -2,6 +2,8 @@
 
 ### → **[rlawoals0529.github.io](https://rlawoals0529.github.io)** — all of it in one place, 20 running in your browser
 
+**[Résumé](https://rlawoals0529.github.io/resume/)** · [Download PDF](https://rlawoals0529.github.io/resume.pdf)
+
 **TypeScript · React · Python · SQL · Cloudflare Workers**
 
 I build browser tools, data products, gaming projects, and interfaces I wish already existed.
