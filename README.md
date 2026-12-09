@@ -56,20 +56,13 @@ security-disclosure, accessibility, and real-world image checks are completed.
 
 | Project | What it is |
 | --- | --- |
-| **[rlawoals0529.github.io](https://github.com/rlawoals0529/rlawoals0529.github.io)** `CSS` | Everything I have built, in one place |
-| **[shelfwear](https://github.com/rlawoals0529/shelfwear)** `TypeScript` | Steam library analysis with local-first parsing, whole-shelf browsing, shareable cards, and friend comparisons. |
-| **[agent-skills](https://github.com/rlawoals0529/agent-skills)** `JavaScript` | Skills for coding agents, built from real failures |
-| **[Homeward](https://github.com/rlawoals0529/Homeward)** | Every service has a story worth keeping. A local-first heritage application for U.S. military veterans. |
+| **[rlawoals0529.github.io](https://github.com/rlawoals0529/rlawoals0529.github.io)** `TypeScript` | Everything I have built, in one place |
 | **[Astralys](https://github.com/rlawoals0529/Astralys)** `TypeScript` | Privacy-first, local-first creative workspace and file conversion toolbox. |
-| **[destiny-roadmap](https://github.com/rlawoals0529/destiny-roadmap)** `JavaScript` | A personal Destiny 2 checklist, from Iconoclasm to the next good step |
-| **[tokenview](https://github.com/rlawoals0529/tokenview)** `TypeScript` | Tokenizer and embedding map for language models |
-| **[skill-radar](https://github.com/rlawoals0529/skill-radar)** `TypeScript` | Which agent skill actually fires, and why |
-| **[Ariadne](https://github.com/rlawoals0529/Ariadne)** `TypeScript` | Evidence-aware search that keeps verified results, plausible pages, and genuine uncertainty separate. |
-| **[hikari](https://github.com/rlawoals0529/hikari)** `JavaScript` | Desktop widgets in HTML, CSS and JavaScript |
-| **[ev-purchase-prediction](https://github.com/rlawoals0529/ev-purchase-prediction)** `Python` | EV purchase prediction, with each model change compared on aligned validation before it survives. |
+| **[agent-skills](https://github.com/rlawoals0529/agent-skills)** `JavaScript` | Skills for coding agents, built from real failures |
 | **[discern](https://github.com/rlawoals0529/discern)** `Python` | Eval harness that knows when a difference is noise |
 | **[depgraph](https://github.com/rlawoals0529/depgraph)** `TypeScript` | The true install cost of an npm dependency |
-| **[gemma-4-developer-agent](https://github.com/rlawoals0529/gemma-4-developer-agent)** `Python` | A coding-agent competition entry where prompt and workflow changes have to earn their place on the benchmark. |
+| **[destiny-roadmap](https://github.com/rlawoals0529/destiny-roadmap)** `JavaScript` | A personal Destiny 2 checklist, from Iconoclasm to the next good step |
+| **[Ariadne](https://github.com/rlawoals0529/Ariadne)** `TypeScript` | Evidence-aware search that keeps verified results, plausible pages, and genuine uncertainty separate. |
 | **[FantasyStats](https://github.com/rlawoals0529/FantasyStats)** `TypeScript` | Fantasy football as probabilities and distributions, benchmarked against what actually happened. |
 | **[sidereal](https://github.com/rlawoals0529/sidereal)** `TypeScript` | A shared night sky built from live measured events and real cataloged stars. |
 | **[pc-audit](https://github.com/rlawoals0529/pc-audit)** `TypeScript` | A Windows audit tool that turns machine data into actionable checks without inventing measurements. |
@@ -77,11 +70,18 @@ security-disclosure, accessibility, and real-world image checks are completed.
 | **[notepad](https://github.com/rlawoals0529/notepad)** `TypeScript` | Type maths in prose, answers in the margin |
 | **[pane](https://github.com/rlawoals0529/pane)** `JavaScript` | Script a Chrome tab over the DevTools Protocol |
 | **[decoder](https://github.com/rlawoals0529/decoder)** `TypeScript` | Paste anything, find out what it is |
+| **[shelfwear](https://github.com/rlawoals0529/shelfwear)** `TypeScript` | Steam library analysis with local-first parsing, whole-shelf browsing, shareable cards, and friend comparisons. |
+| **[tokenview](https://github.com/rlawoals0529/tokenview)** `TypeScript` | Tokenizer and embedding map for language models |
+| **[skill-radar](https://github.com/rlawoals0529/skill-radar)** `TypeScript` | Which agent skill actually fires, and why |
 | **[yozora](https://github.com/rlawoals0529/yozora)** `CSS` | Fifteen nocturnal colour themes for VS Code and terminals |
+| **[hikari](https://github.com/rlawoals0529/hikari)** `JavaScript` | Desktop widgets in HTML, CSS and JavaScript |
 | **[neon-bar](https://github.com/rlawoals0529/neon-bar)** `TypeScript` | A themeable Zebar status bar for Windows |
 | **[skill-lint](https://github.com/rlawoals0529/skill-lint)** `TypeScript` | Linter for agent SKILL.md files |
+| **[Homeward](https://github.com/rlawoals0529/Homeward)** | Every service has a story worth keeping. A local-first heritage application for U.S. military veterans. |
+| **[ev-purchase-prediction](https://github.com/rlawoals0529/ev-purchase-prediction)** `Python` | EV purchase prediction, with each model change compared on aligned validation before it survives. |
+| **[gemma-4-developer-agent](https://github.com/rlawoals0529/gemma-4-developer-agent)** `Python` | A coding-agent competition entry where prompt and workflow changes have to earn their place on the benchmark. |
 
-<sub>Generated from the API. Last refreshed 2026-12-08.</sub>
+<sub>Generated from the API. Last refreshed 2026-12-09.</sub>
 
 <!-- projects:end -->
 
@@ -96,7 +96,7 @@ these repositories. It counts them.
 listed repositories   24
 with a description    24/24
 with a licence        18/24
-checked              2026-12-08
+checked              2026-12-09
 ```
 
 <!-- audit:end -->
