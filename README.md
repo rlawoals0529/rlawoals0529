@@ -1,125 +1,60 @@
-<img src="assets/header.svg" alt="rlawoals0529 — product-minded engineer" width="100%">
+<img src="assets/header.svg" alt="James Kim — software projects and browser tools" width="100%">
 
-### → **[rlawoals0529.github.io](https://rlawoals0529.github.io)** — all of it in one place, 20 running in your browser
+[Portfolio](https://rlawoals0529.github.io/) · [Résumé](https://rlawoals0529.github.io/resume/) · [Download PDF](https://rlawoals0529.github.io/resume.pdf) · [LinkedIn](https://linkedin.com/in/jamesjkim04)
 
-**[Résumé](https://rlawoals0529.github.io/resume/)** · [Download PDF](https://rlawoals0529.github.io/resume.pdf)
+I’m James, a Computer Science graduate from Ole Miss. I build web applications, developer tools, and projects around gaming and computer peripherals. Previously, I interned at Ironflow AI, working on manufacturing software and AI chat.
 
 **TypeScript · React · Python · SQL · Cloudflare Workers**
 
-I build browser tools, data products, gaming projects, and interfaces I wish already existed.
-The part I care about most is where **product decisions, evidence, and implementation have to agree**.
+### Selected projects
 
-Three things I keep coming back to:
+| Project | What you can do |
+| --- | --- |
+| **[Atlas](https://atlas.rlawoals0529.workers.dev/)** | Compare gaming peripherals, explore mouse shapes, and calculate sensitivity settings. |
+| **[Shelfwear](https://shelfwear.rlawoals0529.workers.dev/)** | Explore a Steam library, compare playtime, and export share cards. |
+| **[Ariadne](https://ariadne.rlawoals0529.workers.dev/)** | Check public sites for a username and review the evidence behind each result. |
+| **[Astralys](https://astralys.rlawoals0529.workers.dev/)** | Resize, crop, and convert images in your browser, or turn images into PDFs. |
+| **[sidereal](https://sidereal.rlawoals0529.workers.dev/)** | Explore a globe with Wikipedia edits, earthquakes, ISS position, and aurora forecasts. |
+| **[FantasyStats](https://fantasystats.rlawoals0529.workers.dev/)** | Compare fantasy-football players and explore their scoring distributions. |
 
-- **A claim is not evidence.** Most of my tooling exists because something reported green
-  while guarding nothing.
-- **Unknown is never zero.** A fabricated `0%` is indistinguishable from an idle machine,
-  and it is the number a person acts on.
-- **Make the invariant mechanical.** A rule nobody can forget beats a rule everybody agrees
-  with.
+### Try a tool
 
-### Four places I'd start
+The [portfolio toolbox](https://rlawoals0529.github.io/#toolbox) includes image resizing, text cleanup, unit conversion, a palette editor, and other browser utilities.
 
-**[Ariadne](https://github.com/rlawoals0529/Ariadne)** is an evidence-aware search interface
-that keeps verified results separate from uncertain matches instead of pretending every hit
-means the same thing.
-
-**[shelfwear](https://shelfwear.rlawoals0529.workers.dev)** turns a Steam library into something
-you can actually read and share, with whole-library browsing, top-nine cards, comparisons,
-custom shelves, achievements, and recent activity. Local-file parsing stays in the browser.
-
-**[FantasyStats](https://fantasystats.rlawoals0529.workers.dev)** tells you the odds rather than
-a score, because a projection does not beat a season average and the page says so in its own
-headline. Four seasons, 24,616 player-weeks: the typical weekly error is 6.2 points against a
-mean of seven. So every player is a distribution rather than a number, nothing is ranked that
-cannot be told apart, and the spike probability is the shaded area rather than a figure printed
-beside it.
-
-**[sidereal](https://sidereal.rlawoals0529.workers.dev)** is a night sky you can leave open and
-look around, shared with whoever else has it open. Every light in it traces to a live
-measurement: Wikipedia edits as meteors, USGS earthquakes as ground pulses, the ISS on its real
-track, the NOAA aurora forecast, and 8,920 Hipparcos stars behind them. One Durable Object on the
-edge holds the room, so it opens with no cold start. A test fails the build if anything is drawn
-that no measurement is behind.
-
-### In development
-
-**Astralys** is a local-first creative workspace for image editing and conversion,
-metadata-stripping exports, and single-image PDFs. Files are processed on-device.
-An isolated Rust/WASM experiment explores bounded, cancellable image compositing;
-it is not part of the production editor. The repository is private while naming,
-security-disclosure, accessibility, and real-world image checks are completed.
-
-### What I have built
+<details>
+<summary><strong>Browse all projects</strong></summary>
 
 <!-- projects:start -->
 
-| Project | What it is |
+| Project | What it does |
 | --- | --- |
-| **[rlawoals0529.github.io](https://github.com/rlawoals0529/rlawoals0529.github.io)** `TypeScript` | Everything I have built, in one place |
-| **[Astralys](https://github.com/rlawoals0529/Astralys)** `TypeScript` | Privacy-first, local-first creative workspace and file conversion toolbox. |
-| **[agent-skills](https://github.com/rlawoals0529/agent-skills)** `JavaScript` | Skills for coding agents, built from real failures |
-| **[discern](https://github.com/rlawoals0529/discern)** `Python` | Eval harness that knows when a difference is noise |
-| **[depgraph](https://github.com/rlawoals0529/depgraph)** `TypeScript` | The true install cost of an npm dependency |
-| **[destiny-roadmap](https://github.com/rlawoals0529/destiny-roadmap)** `JavaScript` | A personal Destiny 2 checklist, from Iconoclasm to the next good step |
-| **[Ariadne](https://github.com/rlawoals0529/Ariadne)** `TypeScript` | Evidence-aware search that keeps verified results, plausible pages, and genuine uncertainty separate. |
-| **[FantasyStats](https://github.com/rlawoals0529/FantasyStats)** `TypeScript` | Fantasy football as probabilities and distributions, benchmarked against what actually happened. |
-| **[sidereal](https://github.com/rlawoals0529/sidereal)** `TypeScript` | A shared night sky built from live measured events and real cataloged stars. |
-| **[pc-audit](https://github.com/rlawoals0529/pc-audit)** `TypeScript` | A Windows audit tool that turns machine data into actionable checks without inventing measurements. |
-| **[secondread](https://github.com/rlawoals0529/secondread)** `TypeScript` | Paste code, find out what a reviewer would ask |
-| **[notepad](https://github.com/rlawoals0529/notepad)** `TypeScript` | Type maths in prose, answers in the margin |
-| **[pane](https://github.com/rlawoals0529/pane)** `JavaScript` | Script a Chrome tab over the DevTools Protocol |
-| **[decoder](https://github.com/rlawoals0529/decoder)** `TypeScript` | Paste anything, find out what it is |
-| **[shelfwear](https://github.com/rlawoals0529/shelfwear)** `TypeScript` | Steam library analysis with local-first parsing, whole-shelf browsing, shareable cards, and friend comparisons. |
-| **[tokenview](https://github.com/rlawoals0529/tokenview)** `TypeScript` | Tokenizer and embedding map for language models |
-| **[skill-radar](https://github.com/rlawoals0529/skill-radar)** `TypeScript` | Which agent skill actually fires, and why |
-| **[yozora](https://github.com/rlawoals0529/yozora)** `CSS` | Fifteen nocturnal colour themes for VS Code and terminals |
-| **[hikari](https://github.com/rlawoals0529/hikari)** `JavaScript` | Desktop widgets in HTML, CSS and JavaScript |
-| **[neon-bar](https://github.com/rlawoals0529/neon-bar)** `TypeScript` | A themeable Zebar status bar for Windows |
-| **[skill-lint](https://github.com/rlawoals0529/skill-lint)** `TypeScript` | Linter for agent SKILL.md files |
-| **[Homeward](https://github.com/rlawoals0529/Homeward)** | Every service has a story worth keeping. A local-first heritage application for U.S. military veterans. |
-| **[ev-purchase-prediction](https://github.com/rlawoals0529/ev-purchase-prediction)** `Python` | EV purchase prediction, with each model change compared on aligned validation before it survives. |
-| **[gemma-4-developer-agent](https://github.com/rlawoals0529/gemma-4-developer-agent)** `Python` | A coding-agent competition entry where prompt and workflow changes have to earn their place on the benchmark. |
+| [Atlas](https://github.com/rlawoals0529/atlas) | A sourced gaming-peripheral catalog with filters, side-by-side comparisons, mouse-shape overlays, and sensitivity tools. |
+| [rlawoals0529.github.io](https://github.com/rlawoals0529/rlawoals0529.github.io) | Portfolio, résumé, and browser tools for images, text, colors, and files. |
+| [Astralys](https://github.com/rlawoals0529/Astralys) | A browser-based image workspace for resizing, cropping, format conversion, metadata removal, and image-to-PDF export. |
+| [agent-skills](https://github.com/rlawoals0529/agent-skills) | Reusable Markdown workflows for code review, testing, issue triage, and UI design, with a searchable catalog. |
+| [discern](https://github.com/rlawoals0529/discern) | Compares evaluation results using Wilson confidence intervals and paired McNemar tests. |
+| [depgraph](https://github.com/rlawoals0529/depgraph) | Explores npm dependency graphs with a PostgreSQL-backed API and an interactive web interface. |
+| [destiny-roadmap](https://github.com/rlawoals0529/destiny-roadmap) | A personal Destiny 2 checklist with prerequisites, equipment routes, source links, and browser-local progress. |
+| [Ariadne](https://github.com/rlawoals0529/Ariadne) | Checks public sites for a username and separates confirmed matches, possible matches, missing accounts, and blocked checks. |
+| [FantasyStats](https://github.com/rlawoals0529/FantasyStats) | Displays fantasy-football scoring distributions, player comparisons, and a scorecard using nflverse statistics. |
+| [sidereal](https://github.com/rlawoals0529/sidereal) | Visualizes Wikimedia edits, USGS earthquakes, ISS position, and NOAA aurora forecasts in a shared WebGL sky. |
+| [pc-audit](https://github.com/rlawoals0529/pc-audit) | Collects Windows system measurements and displays a local hardware and performance report. |
+| [secondread](https://github.com/rlawoals0529/secondread) | Analyzes pasted code and diffs with syntax-tree checks, showing findings and the context needed to review them. |
+| [notepad](https://github.com/rlawoals0529/notepad) | A text-based calculator for arithmetic, units, currencies, and dates, with results shown beside each line. |
+| [pane](https://github.com/rlawoals0529/pane) | A dependency-free Node.js CLI for Chrome navigation, JavaScript evaluation, screenshots, and console capture. |
+| [decoder](https://github.com/rlawoals0529/decoder) | Identifies and decodes pasted tokens, hashes, timestamps, and nested encodings in the browser. |
+| [shelfwear](https://github.com/rlawoals0529/shelfwear) | Analyzes Steam libraries from local files or public profiles, with playtime views, comparisons, and share-card exports. |
+| [tokenview](https://github.com/rlawoals0529/tokenview) | Visualizes tokenization and text embeddings with models running in the browser. |
+| [skill-radar](https://github.com/rlawoals0529/skill-radar) | Uses browser-based text embeddings to compare agent-skill triggers, semantic overlap, and token costs. |
+| [yozora](https://github.com/rlawoals0529/yozora) | A collection of fifteen coordinated terminal and VS Code themes, also available as CSS design tokens. |
+| [hikari](https://github.com/rlawoals0529/hikari) | A desktop-widget system with file-based widgets, explicit capability permissions, and a web preview. |
+| [neon-bar](https://github.com/rlawoals0529/neon-bar) | A Windows status bar for Zebar and GlazeWM with workspaces, media, system measurements, and theme selection. |
+| [skill-lint](https://github.com/rlawoals0529/skill-lint) | Checks agent skill files for broken references, naming mismatches, trigger collisions, and context size. |
+| [ev-purchase-prediction](https://github.com/rlawoals0529/ev-purchase-prediction) | A Kaggle EV-purchase classification project using cross-validation, feature engineering, and model ensembles. |
+| [gemma-4-developer-agent](https://github.com/rlawoals0529/gemma-4-developer-agent) | A Gemma-based coding-agent competition entry with repository tools, patch generation, and benchmark packaging. |
 
-<sub>Generated from the API. Last refreshed 2026-12-09.</sub>
+<sub>Updated from public GitHub repositories · 2026-12-09.</sub>
 
 <!-- projects:end -->
-
-### This page checks itself
-
-The rule above says a claim is not evidence, so this page does not claim anything about
-these repositories. It counts them.
-
-<!-- audit:start -->
-
-```
-listed repositories   24
-with a description    24/24
-with a licence        18/24
-checked              2026-12-09
-```
-
-<!-- audit:end -->
-
----
-
-<details>
-<summary><b>How this page maintains itself</b></summary>
-
-<br>
-
-The table above is generated from the GitHub API by
-[`scripts/build-readme.mjs`](scripts/build-readme.mjs), on a schedule and on every push.
-Only the block between two markers is rewritten, so everything hand-written survives.
-
-It **fails loudly** rather than writing an empty table on a bad response. A generator that
-degrades quietly deletes the section it exists to maintain, and you find out weeks later.
-
-The header is a committed SVG rather than a third-party image service, and there are no
-badge images. Nothing on this page is fetched from anywhere at render time, nobody is
-tracked, and it works offline.
-
-That is also why there is no stats card or streak counter: both are someone else's server
-rendering a number about you, and neither is a thing you built.
 
 </details>

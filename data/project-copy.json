@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Ariadne",
+    "description": "Checks public sites for a username and separates confirmed matches, possible matches, missing accounts, and blocked checks."
+  },
+  {
+    "name": "FantasyStats",
+    "description": "Displays fantasy-football scoring distributions, player comparisons, and a scorecard using nflverse statistics."
+  },
+  {
+    "name": "sidereal",
+    "description": "Visualizes Wikimedia edits, USGS earthquakes, ISS position, and NOAA aurora forecasts in a shared WebGL sky."
+  },
+  {
+    "name": "shelfwear",
+    "description": "Analyzes Steam libraries from local files or public profiles, with playtime views, comparisons, and share-card exports."
+  },
+  {
+    "name": "secondread",
+    "description": "Analyzes pasted code and diffs with syntax-tree checks, showing findings and the context needed to review them."
+  },
+  {
+    "name": "notepad",
+    "description": "A text-based calculator for arithmetic, units, currencies, and dates, with results shown beside each line."
+  },
+  {
+    "name": "pc-audit",
+    "description": "Collects Windows system measurements and displays a local hardware and performance report."
+  },
+  {
+    "name": "discern",
+    "description": "Compares evaluation results using Wilson confidence intervals and paired McNemar tests."
+  },
+  {
+    "name": "depgraph",
+    "description": "Explores npm dependency graphs with a PostgreSQL-backed API and an interactive web interface."
+  },
+  {
+    "name": "decoder",
+    "description": "Identifies and decodes pasted tokens, hashes, timestamps, and nested encodings in the browser."
+  },
+  {
+    "name": "tokenview",
+    "description": "Visualizes tokenization and text embeddings with models running in the browser."
+  },
+  {
+    "name": "hikari",
+    "description": "A desktop-widget system with file-based widgets, explicit capability permissions, and a web preview."
+  },
+  {
+    "name": "yozora",
+    "description": "A collection of fifteen coordinated terminal and VS Code themes, also available as CSS design tokens."
+  },
+  {
+    "name": "skill-radar",
+    "description": "Uses browser-based text embeddings to compare agent-skill triggers, semantic overlap, and token costs."
+  },
+  {
+    "name": "pane",
+    "description": "A dependency-free Node.js CLI for Chrome navigation, JavaScript evaluation, screenshots, and console capture."
+  },
+  {
+    "name": "neon-bar",
+    "description": "A Windows status bar for Zebar and GlazeWM with workspaces, media, system measurements, and theme selection."
+  },
+  {
+    "name": "skill-lint",
+    "description": "Checks agent skill files for broken references, naming mismatches, trigger collisions, and context size."
+  },
+  {
+    "name": "agent-skills",
+    "description": "Reusable Markdown workflows for code review, testing, issue triage, and UI design, with a searchable catalog."
+  },
+  {
+    "name": "Astralys",
+    "description": "A browser-based image workspace for resizing, cropping, format conversion, metadata removal, and image-to-PDF export."
+  },
+  {
+    "name": "atlas",
+    "description": "A sourced gaming-peripheral catalog with filters, side-by-side comparisons, mouse-shape overlays, and sensitivity tools."
+  },
+  {
+    "name": "destiny-roadmap",
+    "description": "A personal Destiny 2 checklist with prerequisites, equipment routes, source links, and browser-local progress."
+  },
+  {
+    "name": "ev-purchase-prediction",
+    "description": "A Kaggle EV-purchase classification project using cross-validation, feature engineering, and model ensembles."
+  },
+  {
+    "name": "gemma-4-developer-agent",
+    "description": "A Gemma-based coding-agent competition entry with repository tools, patch generation, and benchmark packaging."
+  },
+  {
+    "name": "rlawoals0529.github.io",
+    "description": "Portfolio, résumé, and browser tools for images, text, colors, and files."
+  }
+]
