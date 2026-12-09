@@ -28,30 +28,30 @@ The [portfolio toolbox](https://rlawoals0529.github.io/#toolbox) includes image 
 
 | Project | What it does |
 | --- | --- |
-| [Atlas](https://github.com/rlawoals0529/atlas) | A sourced gaming-peripheral catalog with filters, side-by-side comparisons, mouse-shape overlays, and sensitivity tools. |
-| [rlawoals0529.github.io](https://github.com/rlawoals0529/rlawoals0529.github.io) | Portfolio, résumé, and browser tools for images, text, colors, and files. |
-| [Astralys](https://github.com/rlawoals0529/Astralys) | A browser-based image workspace for resizing, cropping, format conversion, metadata removal, and image-to-PDF export. |
+| [atlas](https://github.com/rlawoals0529/atlas) | A sourced gaming-peripheral catalog with filters, side-by-side comparisons, mouse-shape overlays, and sensitivity tools. |
 | [agent-skills](https://github.com/rlawoals0529/agent-skills) | Reusable Markdown workflows for code review, testing, issue triage, and UI design, with a searchable catalog. |
-| [discern](https://github.com/rlawoals0529/discern) | Compares evaluation results using Wilson confidence intervals and paired McNemar tests. |
+| [Ariadne](https://github.com/rlawoals0529/Ariadne) | Checks public sites for a username and separates confirmed matches, possible matches, missing accounts, and blocked checks. |
+| [Astralys](https://github.com/rlawoals0529/Astralys) | A browser-based image workspace for resizing, cropping, format conversion, metadata removal, and image-to-PDF export. |
+| [decoder](https://github.com/rlawoals0529/decoder) | Identifies and decodes pasted tokens, hashes, timestamps, and nested encodings in the browser. |
 | [depgraph](https://github.com/rlawoals0529/depgraph) | Explores npm dependency graphs with a PostgreSQL-backed API and an interactive web interface. |
 | [destiny-roadmap](https://github.com/rlawoals0529/destiny-roadmap) | A personal Destiny 2 checklist with prerequisites, equipment routes, source links, and browser-local progress. |
-| [Ariadne](https://github.com/rlawoals0529/Ariadne) | Checks public sites for a username and separates confirmed matches, possible matches, missing accounts, and blocked checks. |
+| [discern](https://github.com/rlawoals0529/discern) | Compares evaluation results using Wilson confidence intervals and paired McNemar tests. |
+| [ev-purchase-prediction](https://github.com/rlawoals0529/ev-purchase-prediction) | A Kaggle EV-purchase classification project using cross-validation, feature engineering, and model ensembles. |
 | [FantasyStats](https://github.com/rlawoals0529/FantasyStats) | Displays fantasy-football scoring distributions, player comparisons, and a scorecard using nflverse statistics. |
-| [sidereal](https://github.com/rlawoals0529/sidereal) | Visualizes Wikimedia edits, USGS earthquakes, ISS position, and NOAA aurora forecasts in a shared WebGL sky. |
-| [pc-audit](https://github.com/rlawoals0529/pc-audit) | Collects Windows system measurements and displays a local hardware and performance report. |
-| [secondread](https://github.com/rlawoals0529/secondread) | Analyzes pasted code and diffs with syntax-tree checks, showing findings and the context needed to review them. |
-| [notepad](https://github.com/rlawoals0529/notepad) | A text-based calculator for arithmetic, units, currencies, and dates, with results shown beside each line. |
-| [pane](https://github.com/rlawoals0529/pane) | A dependency-free Node.js CLI for Chrome navigation, JavaScript evaluation, screenshots, and console capture. |
-| [decoder](https://github.com/rlawoals0529/decoder) | Identifies and decodes pasted tokens, hashes, timestamps, and nested encodings in the browser. |
-| [shelfwear](https://github.com/rlawoals0529/shelfwear) | Analyzes Steam libraries from local files or public profiles, with playtime views, comparisons, and share-card exports. |
-| [tokenview](https://github.com/rlawoals0529/tokenview) | Visualizes tokenization and text embeddings with models running in the browser. |
-| [skill-radar](https://github.com/rlawoals0529/skill-radar) | Uses browser-based text embeddings to compare agent-skill triggers, semantic overlap, and token costs. |
-| [yozora](https://github.com/rlawoals0529/yozora) | A collection of fifteen coordinated terminal and VS Code themes, also available as CSS design tokens. |
+| [gemma-4-developer-agent](https://github.com/rlawoals0529/gemma-4-developer-agent) | A Gemma-based coding-agent competition entry with repository tools, patch generation, and benchmark packaging. |
 | [hikari](https://github.com/rlawoals0529/hikari) | A desktop-widget system with file-based widgets, explicit capability permissions, and a web preview. |
 | [neon-bar](https://github.com/rlawoals0529/neon-bar) | A Windows status bar for Zebar and GlazeWM with workspaces, media, system measurements, and theme selection. |
+| [notepad](https://github.com/rlawoals0529/notepad) | A text-based calculator for arithmetic, units, currencies, and dates, with results shown beside each line. |
+| [pane](https://github.com/rlawoals0529/pane) | A dependency-free Node.js CLI for Chrome navigation, JavaScript evaluation, screenshots, and console capture. |
+| [pc-audit](https://github.com/rlawoals0529/pc-audit) | Collects Windows system measurements and displays a local hardware and performance report. |
+| [rlawoals0529.github.io](https://github.com/rlawoals0529/rlawoals0529.github.io) | Portfolio, résumé, and browser tools for images, text, colors, and files. |
+| [secondread](https://github.com/rlawoals0529/secondread) | Analyzes pasted code and diffs with syntax-tree checks, showing findings and the context needed to review them. |
+| [shelfwear](https://github.com/rlawoals0529/shelfwear) | Analyzes Steam libraries from local files or public profiles, with playtime views, comparisons, and share-card exports. |
+| [sidereal](https://github.com/rlawoals0529/sidereal) | Visualizes Wikimedia edits, USGS earthquakes, ISS position, and NOAA aurora forecasts in a shared WebGL sky. |
 | [skill-lint](https://github.com/rlawoals0529/skill-lint) | Checks agent skill files for broken references, naming mismatches, trigger collisions, and context size. |
-| [ev-purchase-prediction](https://github.com/rlawoals0529/ev-purchase-prediction) | A Kaggle EV-purchase classification project using cross-validation, feature engineering, and model ensembles. |
-| [gemma-4-developer-agent](https://github.com/rlawoals0529/gemma-4-developer-agent) | A Gemma-based coding-agent competition entry with repository tools, patch generation, and benchmark packaging. |
+| [skill-radar](https://github.com/rlawoals0529/skill-radar) | Uses browser-based text embeddings to compare agent-skill triggers, semantic overlap, and token costs. |
+| [tokenview](https://github.com/rlawoals0529/tokenview) | Visualizes tokenization and text embeddings with models running in the browser. |
+| [yozora](https://github.com/rlawoals0529/yozora) | A collection of fifteen coordinated terminal and VS Code themes, also available as CSS design tokens. |
 
 <sub>Updated from public GitHub repositories · 2026-12-09.</sub>
 
